@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "experiment_name": "Targeted Attack - 5.0x multiplier",
+    "description": "Targeting ID 0x100 (Brake Pressure) with 5.0x attack multiplier",
+    "timestamp": "2026-01-18T16:32:36.183811",
+    "interface": "vcan0",
+    "bitrate": 500000,
+    "start_time": 1768734156.1838067,
+    "total_duration": 92.19340491294861
+  },
+  "phases": {
+    "baseline": {
+      "duration": 30.48362398147583,
+      "theoretical_load": 12.80616,
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 15613,
+        "duration_seconds": 30.276525497436523,
+        "message_rate": 515.680043977369,
+        "unique_ids": 11,
+        "id_counts": {
+          "192": 3210,
+          "208": 1480,
+          "224": 1479,
+          "256": 3217,
+          "272": 2920,
+          "288": 1482,
+          "304": 301,
+          "1280": 326,
+          "1296": 303,
+          "1792": 599,
+          "512": 296
+        }
+      },
+      "probe_ids": [
+        "0x0C0",
+        "0x100",
+        "0x200",
+        "0x500",
+        "0x700"
+      ]
+    },
+    "attack_targeted": {
+      "attack_type": "targeted",
+      "duration": 31.077681064605713,
+      "attack_config": {
+        "target_id": 256,
+        "attack_id_offset": -16,
+        "target_period_ms": 10.0,
+        "attack_multiplier": 5.0,
+        "data_length": 8,
+        "duration": 30.0
+      },
+      "attack_statistics": {
+        "target_id": 256,
+        "attack_id": 240,
+        "priority_relationship": "higher",
+        "messages_sent": 13231,
+        "duration_seconds": 30.07854437828064,
+        "average_rate": 439.8816589526835,
+        "target_rate": 100.0,
+        "attack_multiplier": 5.0
+      },
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 28852,
+        "duration_seconds": 30.949605464935303,
+        "message_rate": 932.2251307108968,
+        "unique_ids": 12,
+        "id_counts": {
+          "192": 3213,
+          "208": 1481,
+          "224": 1482,
+          "256": 3211,
+          "272": 2915,
+          "288": 1480,
+          "304": 301,
+          "1280": 327,
+          "1296": 309,
+          "1792": 606,
+          "240": 13231,
+          "512": 296
+        }
+      },
+      "probe_ids": [
+        "0x0C0",
+        "0x100",
+        "0x200",
+        "0x500",
+        "0x700"
+      ]
+    },
+    "recovery": {
+      "duration": 20.367907524108887,
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 10415,
+        "duration_seconds": 20.214046955108643,
+        "message_rate": 515.2357676386937,
+        "unique_ids": 11,
+        "id_counts": {
+          "192": 2144,
+          "208": 989,
+          "224": 986,
+          "256": 2143,
+          "272": 1949,
+          "288": 988,
+          "304": 201,
+          "1280": 217,
+          "1296": 202,
+          "1792": 399,
+          "512": 197
+        }
+      }
+    }
+  }
+}

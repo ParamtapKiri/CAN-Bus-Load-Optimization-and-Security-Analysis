@@ -1,0 +1,27 @@
+================================================================
+CAN BUS SECURITY RESEARCH - MASTER SUMMARY
+================================================================
+
+Compilation Date: Sat Jan 17 03:51:12 PM IST 2026
+Number of Experiments: 4
+
+Experiment Directories Included:
+  - exp1_high_priority_20260117_151415
+  - exp2_random_id_20260117_152114
+  - exp3_targeted_20260117_152630
+  - exp4_burst_20260117_153327
+
+Directory Structure:
+  data/          - All CSV data files
+  plots/         - All generated plots (PNG)
+  reports/       - JSON and text reports
+  latex/         - LaTeX tables for papers
+  raw_logs/      - Raw experiment logs
+
+File Counts:
+  CSV files: 10
+  Plots: 0
+  Reports: 12
+  LaTeX tables: 0
+
+================================================================

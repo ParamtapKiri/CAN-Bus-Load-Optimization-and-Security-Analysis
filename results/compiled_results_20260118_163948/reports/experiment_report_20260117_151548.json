@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "experiment_name": "High-Priority Flooding - 1000 msg/s",
+    "description": "Testing high-priority flooding attack (ID 0x001-0x010) at 1000 msg/s",
+    "timestamp": "2026-01-17T15:14:15.332515",
+    "interface": "vcan0",
+    "bitrate": 500000,
+    "start_time": 1768643055.3325138,
+    "total_duration": 93.20772862434387
+  },
+  "phases": {
+    "baseline": {
+      "duration": 30.342692613601685,
+      "theoretical_load": 12.80616,
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 15587,
+        "duration_seconds": 30.2372624874115,
+        "message_rate": 515.4897870298029,
+        "unique_ids": 11,
+        "id_counts": {
+          "192": 3205,
+          "208": 1478,
+          "224": 1479,
+          "256": 3208,
+          "272": 2913,
+          "288": 1482,
+          "304": 300,
+          "1280": 326,
+          "1296": 301,
+          "1792": 599,
+          "512": 296
+        }
+      },
+      "probe_ids": [
+        "0x0C0",
+        "0x100",
+        "0x200",
+        "0x500",
+        "0x700"
+      ]
+    },
+    "attack_high_priority": {
+      "attack_type": "high_priority",
+      "duration": 31.34451985359192,
+      "attack_config": {
+        "attack_id_min": 1,
+        "attack_id_max": 16,
+        "message_rate": 1000.0,
+        "data_length": 8,
+        "duration": 30.0,
+        "burst_mode": false
+      },
+      "attack_statistics": {
+        "messages_sent": 23304,
+        "duration_seconds": 30.08368754386902,
+        "average_rate": 774.6390786042218,
+        "target_rate": 1000.0,
+        "attack_id_range": [
+          1,
+          16
+        ]
+      },
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 38861,
+        "duration_seconds": 31.118425846099854,
+        "message_rate": 1248.8099556253917,
+        "unique_ids": 27,
+        "id_counts": {
+          "192": 3194,
+          "208": 1477,
+          "224": 1476,
+          "256": 3196,
+          "272": 2901,
+          "288": 1476,
+          "304": 300,
+          "1280": 326,
+          "1296": 310,
+          "1792": 606,
+          "1": 1446,
+          "16": 1445,
+          "5": 1435,
+          "12": 1488,
+          "10": 1472,
+          "2": 1414,
+          "14": 1409,
+          "11": 1454,
+          "9": 1406,
+          "4": 1560,
+          "6": 1420,
+          "8": 1482,
+          "3": 1447,
+          "13": 1510,
+          "15": 1442,
+          "512": 295,
+          "7": 1474
+        }
+      },
+      "probe_ids": [
+        "0x0C0",
+        "0x100",
+        "0x200",
+        "0x500",
+        "0x700"
+      ]
+    },
+    "recovery": {
+      "duration": 21.175026178359985,
+      "latency_stats": {},
+      "collection_stats": {
+        "total_messages": 10413,
+        "duration_seconds": 21.020891189575195,
+        "message_rate": 495.36434521691814,
+        "unique_ids": 11,
+        "id_counts": {
+          "192": 2137,
+          "208": 985,
+          "224": 987,
+          "256": 2139,
+          "272": 1943,
+          "288": 989,
+          "304": 200,
+          "1280": 218,
+          "1296": 210,
+          "1792": 408,
+          "512": 197
+        }
+      }
+    }
+  }
+}

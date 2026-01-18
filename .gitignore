@@ -1,0 +1,22 @@
+# Build files
+build/
+bin/
+*.o
+*.out
+*.elf
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+*.swp
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Python cache (if any)
+__pycache__/
+*.pyc
